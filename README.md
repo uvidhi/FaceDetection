@@ -1,47 +1,62 @@
-# Face Detection using Python and OpenCV
+# Face Detection Using Python and OpenCV
 
-## Project Description
-This project detects human faces in real time using a webcam and OpenCV's Haar Cascade classifier.
+## Project Overview
+
+This project is a real-time face detection system developed using Python and OpenCV. It captures live video from a webcam and detects human faces using the Haar Cascade Classifier. Detected faces are highlighted with rectangles on the screen.
 
 ## Features
-- Real-time face detection
-- Webcam support
-- Draws rectangles around detected faces
-- Displays the number of faces detected
+
+* Real-time face detection using a webcam
+* Detects one or multiple faces
+* Draws rectangles around detected faces
+* Simple and easy-to-understand implementation
 
 ## Technologies Used
-- Python 3.13
-- OpenCV
-- NumPy
 
-## Installation
+* Python 3.13
+* OpenCV
+* Haar Cascade Classifier
 
-Clone the repository:
+## Project Files
 
-```bash
-git clone https://github.com/your-username/FaceDetection.git
-```
+* `face_detection.py` – Main Python program
+* `haarcascade_frontalface_default.xml` – Haar Cascade classifier used for face detection
 
-Go to the project folder:
+## How to Run the Project
 
-```bash
-cd FaceDetection
-```
+1. Install the required library:
 
-Install dependencies:
+   ```
+   pip install opencv-python
+   ```
 
-```bash
-pip install -r requirements.txt
-```
+2. Open the project in PyCharm or VS Code.
 
-Run the project:
+3. Run the `face_detection.py` file.
 
-```bash
-python face_detection.py
-```
+4. Allow camera access if prompted by your operating system.
 
-## Controls
-- Press **q** to exit the application.
+5. The webcam will open and detect faces in real time.
+
+6. Press **Q** on the keyboard to close the application.
+
+## Applications
+
+* Attendance systems
+* Security and surveillance
+* Face recognition projects
+* Smart camera applications
+* Human-computer interaction
+
+## Future Enhancements
+
+* Face recognition with names
+* Face mask detection
+* Smile detection
+* Eye detection
+* Attendance management system
+* Emotion detection
 
 ## Author
-Vidhi Upadhyay
+
+**Vidhi Upadhyay**
